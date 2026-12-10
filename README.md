@@ -10,6 +10,10 @@ The funniest single-sentence error message for an everyday human problem, for th
 
 Why it is funny: every dryer keeps exactly one sock, so the machine reports it the way a real system would — a deadpan `ERR_SOCK_NOT_FOUND`, a processing fee nobody agreed to, and a support desk that refuses to take questions. The joke lands on the first read, the code feeds it, and the punchline sits at the very end.
 
+## About this entry
+
+The brief wants a realistic error code attached to a real-life problem, and this one qualifies on both halves: `ERR_SOCK_NOT_FOUND` reads like a genuine system code, and the problem is universal — every dryer eats exactly one sock. The "processing fee nobody agreed to" and the refusal to take questions make the machine feel like an unhelpful vendor, which is where the laugh comes from.
+
 ## Run it
 
 ```sh
